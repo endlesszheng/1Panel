@@ -56,6 +56,7 @@ import { openPage } from '@/utils/router';
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { hasPermissionMetaAccess, hasRouteAccess } from '@/utils/rbac';
+import { resolveEditionUrl } from '@/utils/xpack';
 import { useGlobalStore } from '@/composables/useGlobalStore';
 import { getSettingBaseInfo } from '@/api/modules/setting';
 import { listNodes } from '@/utils/node';
@@ -210,14 +211,7 @@ function loadExpiresAlert() {
 }
 
 function goXpack() {
-    if (isIntl.value) {
-        const url = isEnterprise.value
-            ? 'https://1panel.pro/enterprise-edition'
-            : 'https://1panel.pro/pro-edition';
-        window.open(url, '_blank', 'noopener,noreferrer');
-        return;
-    }
-    const url = isEnterprise.value ? 'https://1panel.cn/enterprise.html' : 'https://www.lxware.cn/1panel';
+    const url = resolveEditionUrl(isIntl.value, isEnterprise.value, 'purchase');
     window.open(url, '_blank', 'noopener,noreferrer');
 }
 

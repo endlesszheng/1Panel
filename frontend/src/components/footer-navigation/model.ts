@@ -22,10 +22,14 @@ export interface FooterNavigationSettingEditor {
     isDirty: () => boolean;
 }
 
-export const createDefaultFooterNavigationLinks = (isIntl: boolean, docsUrl: string): FooterNavigationLinks => ({
+export const createDefaultFooterNavigationLinks = (
+    isIntl: boolean,
+    docsUrl: string,
+    learnMoreUrl: string,
+): FooterNavigationLinks => ({
     learnMore: {
         visible: true,
-        url: isIntl ? 'https://1panel.pro/pro-edition' : 'https://1panel.cn/versions.html',
+        url: learnMoreUrl,
     },
     forum: {
         visible: true,

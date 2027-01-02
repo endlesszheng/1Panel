@@ -12,6 +12,7 @@
 
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { resolveEditionUrl } from '@/utils/xpack';
 import { getEnterpriseFooterSetting } from '@/extensions/footer-setting';
 import { useGlobalStore } from '@/composables/useGlobalStore';
 import {
@@ -23,11 +24,13 @@ import {
 import type { FooterNavigationKey, FooterNavigationSetting } from './model';
 import { FOOTER_NAVIGATION_REFRESH_EVENT } from './event';
 
-const { docsUrl, isEE, isIntl } = useGlobalStore();
+const { docsUrl, isEE, isEnterprise, isIntl } = useGlobalStore();
 const setting = ref<FooterNavigationSetting | null>(null);
 let loadGeneration = 0;
 
-const defaults = computed(() => createDefaultFooterNavigationLinks(isIntl.value, docsUrl.value));
+const defaults = computed(() =>
+    createDefaultFooterNavigationLinks(isIntl.value, docsUrl.value, resolveEditionUrl(isIntl.value, isEnterprise.value)),
+);
 const links = computed(() => mergeFooterNavigationLinks(setting.value, defaults.value));
 const labels: Record<FooterNavigationKey, string> = {
     learnMore: 'license.knowMorePro',

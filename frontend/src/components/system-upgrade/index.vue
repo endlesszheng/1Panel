@@ -43,9 +43,10 @@ import Releases from '@/components/system-upgrade/releases/index.vue';
 import i18n from '@/lang';
 import { MsgSuccess } from '@/utils/message';
 import { onMounted, ref } from 'vue';
+import { resolveEditionUrl } from '@/utils/xpack';
 import { useGlobalStore } from '@/composables/useGlobalStore';
 
-const { isOffline, isMasterPro, isEE, isIntl, isAdmin, hasNewVersion, globalStore } = useGlobalStore();
+const { isOffline, isMasterPro, isEE, isEnterprise, isIntl, isAdmin, hasNewVersion, globalStore } = useGlobalStore();
 const upgradeRef = ref();
 const releasesRef = ref();
 
@@ -64,11 +65,8 @@ const getVersionLog = () => {
 };
 
 const toLxware = () => {
-    if (!isIntl.value) {
-        window.open('https://www.lxware.cn/1panel' + '', '_blank', 'noopener,noreferrer');
-    } else {
-        window.open('https://1panel.pro/pro-edition', '_blank', 'noopener,noreferrer');
-    }
+    const url = resolveEditionUrl(isIntl.value, false, 'purchase');
+    window.open(url, '_blank', 'noopener,noreferrer');
 };
 
 const to1Panel = () => {
@@ -77,11 +75,8 @@ const to1Panel = () => {
 };
 
 const toEdition = () => {
-    if (!isIntl.value) {
-        window.open('https://1panel.cn/versions.html' + '', '_blank', 'noopener,noreferrer');
-    } else {
-        window.open('https://1panel.pro/pro-edition', '_blank', 'noopener,noreferrer');
-    }
+    const url = resolveEditionUrl(isIntl.value, isEnterprise.value);
+    window.open(url, '_blank', 'noopener,noreferrer');
 };
 
 const onLoadUpgradeInfo = async () => {

@@ -70,7 +70,12 @@ import { MsgSuccess } from '@/utils/message';
 import { uploadLicense, uploadEnterpriseLicense } from '@/api/modules/setting';
 import DockerProxy from '@/components/docker-proxy/index.vue';
 import { UploadFile, UploadFiles, UploadInstance, UploadProps, UploadRawFile, genFileId } from 'element-plus';
-import { getXpackSettingForTheme, loadMasterProductProFromDB, loadProductProFromDB } from '@/utils/xpack';
+import {
+    getXpackSettingForTheme,
+    loadMasterProductProFromDB,
+    loadProductProFromDB,
+    resolveEditionUrl,
+} from '@/utils/xpack';
 import { useGlobalStore } from '@/composables/useGlobalStore';
 const { isIntl, isEnterprise, currentNode, isProductPro, isMasterProductPro, isEnterpriseLicensed } = useGlobalStore();
 
@@ -120,11 +125,8 @@ const handleExceed: UploadProps['onExceed'] = (files) => {
 };
 
 const toEdition = () => {
-    if (!isIntl.value) {
-        window.open('https://1panel.cn/versions.html' + '', '_blank', 'noopener,noreferrer');
-    } else {
-        window.open('https://1panel.pro/pro-edition', '_blank', 'noopener,noreferrer');
-    }
+    const url = resolveEditionUrl(isIntl.value, isEnterprise.value);
+    window.open(url, '_blank', 'noopener,noreferrer');
 };
 
 const submit = async () => {

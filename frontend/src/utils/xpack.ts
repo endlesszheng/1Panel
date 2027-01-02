@@ -181,3 +181,17 @@ export async function getXpackSettingForTheme() {
 export async function updateXpackSettingByKey(key: string, value: string) {
     return updateXpackSettingByKeyFromExtension(key, value);
 }
+
+export function resolveEditionUrl(
+    isIntl: boolean,
+    isEnterprise: boolean,
+    target: 'overview' | 'purchase' = 'overview',
+): string {
+    if (isEnterprise) {
+        return isIntl ? 'https://1panel.pro/enterprise-edition' : 'https://1panel.cn/enterprise.html';
+    }
+    if (isIntl) {
+        return 'https://1panel.pro/pro-edition';
+    }
+    return target === 'purchase' ? 'https://www.lxware.cn/1panel' : 'https://1panel.cn/versions.html';
+}
