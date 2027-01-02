@@ -33,7 +33,9 @@
 </p>
 
 [![观看视频](https://resource.fit2cloud.com/1panel/img/overview_video.png)](https://www.bilibili.com/video/BV1Mt421n7LZ/)
+
 ---
+
 ## 什么是 1Panel？
 
 1Panel 是一款现代化的开源 Linux 服务器运维管理面板，同时也是轻量级的 AI 管理平台。通过直观易用的 Web 界面，1Panel 帮助用户轻松掌控服务器全局：无论是 AI 智能体与本地大模型，还是网站、数据库、容器、文件及计划任务，所有核心运维场景均能一站式高效管理。

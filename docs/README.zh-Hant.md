@@ -1,5 +1,4 @@
 <p align="center"><a href="https://1panel.cn"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
-<p align="center"><b>Open-source Linux server management panel and lightweight AI platform</b></p>
 <p align="center"><b>現代化、開源的 Linux 伺服器管理面板與輕量級 AI 管理平台</b></p>
 <p align="center">
   <a href="https://trendshift.io/repositories/2462" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2462" alt="1Panel-dev%2F1Panel | Trendshift" style="width: 180px; height: auto;" /></a>
@@ -32,17 +31,18 @@
   <a href="/docs/README.lo.md"><img alt="ພາສາລາວ" src="https://wsrv.nl/?url=https://img.shields.io/badge/%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2%E0%BA%A5%E0%BA%B2%E0%BA%A7-d9d9d9&amp;w=66&amp;h=20&amp;fit=cover&amp;dpr=2&amp;output=png" width="66" height="20"></a>
 </p>
 
-[![Watch the video](https://resource.fit2cloud.com/1panel/img/overview_video.png)](https://www.bilibili.com/video/BV1Mt421n7LZ/)
+[![觀看影片](https://resource.fit2cloud.com/1panel/img/overview_video.png)](https://www.bilibili.com/video/BV1Mt421n7LZ/)
 
-------------------------------
+---
+
 ## 什麼是 1Panel？
 
 1Panel 是一款現代化的開源 Linux 伺服器維運管理面板，同時也是輕量級 AI 管理平台。透過直覺易用的 Web 介面，使用者可以集中管理伺服器、網站、資料庫、容器、檔案和 AI 智慧體。全球已有超過 250 萬次 1Panel 安裝經過驗證。
 
 - **AI 管理**：提供從底層硬體到智慧體（Metal-to-Agent）的統一管理平台，整合 AI 閘道和 Skills Hub，並支援集中管理智慧體與模型。
 - **高效視覺化維運**：透過 Web 介面管理 Linux 伺服器，包括主機監控、檔案、資料庫和容器。
-- **快速建置網站**：整合 WordPress、Halo 等程式，簡化網域綁定和 SSL 憑證設定。
-- **精選應用商店**：目前提供 211+ 個應用程式，支援一鍵安裝與升級。
+- **快速建置網站**：深度整合 WordPress 與 Halo 等主流建站程式，一鍵完成網域綁定與 SSL 憑證設定，大幅降低建站門檻。
+- **精選應用商店**：內建精選開源應用程式，支援一鍵安裝與升級。
 - **企業級安全**：以容器技術部署應用程式以減少漏洞暴露面，並提供防火牆、WAF 和日誌稽核等安全能力。
 - **一鍵資料備份**：支援備份與還原，並可串接多種雲端儲存服務。
 
@@ -72,7 +72,7 @@ bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_star
 如果是用於離線環境，推薦使用 [安裝包方式](https://docs.fit2cloud.com/1panel/installation/enterprise-installation/) 進行安裝部署。
 
 安裝完成後，在瀏覽器中開啟 `http://<伺服器IP>:<連接埠>/<安全入口>`。如需查看登入資訊，可透過 SSH 執行 `1pctl user-info`。
-## 介面截圖
+
 ## 介面截圖
 
 ![1Panel 介面](https://resource.1panel.pro/img/overview_en_v2.png)
