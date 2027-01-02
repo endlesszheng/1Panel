@@ -37,7 +37,7 @@
 ------------------------------
 ## 什麼是 1Panel？
 
-1Panel 是一款現代化的開源 Linux 伺服器維運管理面板，同時也是輕量級 AI 管理平台。透過直覺易用的 Web 介面，使用者可以集中管理伺服器、網站、資料庫、容器、檔案和 AI 智慧體。1Panel 深受全球 250 萬名以上自架服務使用者喜愛。
+1Panel 是一款現代化的開源 Linux 伺服器維運管理面板，同時也是輕量級 AI 管理平台。透過直覺易用的 Web 介面，使用者可以集中管理伺服器、網站、資料庫、容器、檔案和 AI 智慧體。全球已有超過 250 萬次 1Panel 安裝經過驗證。
 
 - **AI 管理**：提供從底層硬體到智慧體（Metal-to-Agent）的統一管理平台，整合 AI 閘道和 Skills Hub，並支援集中管理智慧體與模型。
 - **高效視覺化維運**：透過 Web 介面管理 Linux 伺服器，包括主機監控、檔案、資料庫和容器。
@@ -48,20 +48,23 @@
 
 ## 為什麼選擇 1Panel？
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| 官方文件所列功能 | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
 | 免費且開源 | ✅ | ❌ | 部分 | ✅ |
-| AI 管理 | ✅ | ❌ | ❌ | ❌ |
-| 一鍵應用商店 | ✅ 211+ 個應用程式 | ❌ | ✅ | ❌ |
-| 現代化介面（2020 年後） | ✅ | ❌ | 部分 | ❌ |
-| Docker / 容器管理 | ✅ | ❌ | ❌ | ❌ |
-| 持續活躍開發 | ✅ | ✅ | ✅ | 較慢 |
+| AI 管理 | ✅ | AI 助手 | AI 助手 | ❌ |
+| 一鍵應用商店 | ✅ 211+ 應用程式 | 部分 | ✅ | ❌ |
+| Docker / 容器管理 | ✅ | Plesk 擴充功能 | ✅ | 第三方模組 |
+| Docker Compose 編排 | ✅ | Plesk 擴充功能 | ✅ | ❌ |
+| 面板快照與還原 | ✅ | ❌ | ❌ | ❌ |
+| 虛擬機器管理 | ✅ | ❌ | ❌ | Cloudmin |
+| GPU 監控 | ✅ | ❌ | ❌ | ❌ |
 
 ## 快速開始
 
 **一鍵安裝**
 
-執行如下指令一鍵安裝 1Panel:
+請以 `root` 使用者身分執行以下指令，一鍵安裝 1Panel。
+
 ```bash
 bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_start.sh)"
 ```
@@ -70,13 +73,28 @@ bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_star
 
 安裝完成後，在瀏覽器中開啟 `http://<伺服器IP>:<連接埠>/<安全入口>`。如需查看登入資訊，可透過 SSH 執行 `1pctl user-info`。
 ## 介面截圖
+## 介面截圖
 
 ![1Panel 介面](https://resource.1panel.pro/img/overview_en_v2.png)
-## 專業版
 
-相比社區版，1Panel 專業版提供更多網站安全、監控與運維能力，包括 WAF 增強、網站防篡改、網站監控報表、安全運維報表、行動 App、自訂 LOGO 與主題等。 [查看專業版詳細介紹](https://www.lxware.cn/1panel)。
+## 版本比較
 
-中國區各版本的權益與價格請參閱[官方版本對比](https://1panel.cn/versions.html)。
+1Panel 社群版永久免費。專業版和企業版為團隊協作和正式環境提供更多功能。
+
+| 功能 | 社群版 | 專業版 | 企業版 |
+|---|:---:|:---:|:---:|
+| 一鍵安裝應用程式 | ✅ | ✅ | ✅ |
+| OpenClaw 智能體 | 5 | 不限 | 不限 |
+| 虛擬機器管理 | ✅ | ✅ | ✅ |
+| AI 閘道使用者 | 10 | 10 | 不限 |
+| 進階 WAF | ❌ | ✅ | ✅ |
+| 網站防竄改 | ❌ | ✅ | ✅ |
+| 網站監控報表 | ❌ | ✅ | ✅ |
+| 多節點管理 | ❌ | ✅ | ✅ |
+| 自訂 Logo | ❌ | ✅ | ✅ |
+| 企業級支援 | ❌ | ❌ | ✅ |
+
+[官方版本比較](https://1panel.cn/versions.html) · [專業版詳細介紹](https://www.lxware.cn/1panel)
 
 ## 社群與支援
 
@@ -87,7 +105,8 @@ bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_star
 
 ## 飛致雲的其他明星項目
 
-- [MaxKB](https://github.com/1Panel-dev/MaxKB/) - 基於 LLM 大語言模型的開源知識庫問答系統
+- [MaxKB](https://github.com/1Panel-dev/MaxKB/) - 開源 AI 智慧體平台
+- [Cordys](https://github.com/1Panel-dev/CordysCRM) - 新一代開源 AI CRM 系統
 - [JumpServer](https://github.com/jumpserver/jumpserver/) - 廣受歡迎的開源堡壘機
 - [Halo](https://github.com/halo-dev/halo/) - 強大易用的開源建站工具
 - [DataEase](https://github.com/dataease/dataease/) - 人人可用的開源資料可視化分析工具

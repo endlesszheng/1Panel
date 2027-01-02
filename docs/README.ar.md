@@ -1,26 +1,27 @@
 <div dir="rtl">
 
 <p align="center"><a href="https://1panel.pro"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
-<p align="center"><b>أفضل أداة إدارة خوادم لينكس عبر الويب بتقييم عالٍ</b></p>
 <p align="center">
-  <a href="https://trendshift.io/repositories/2462" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2462" alt="1Panel-dev%2F1Panel | Trendshift" style="width: 180px; height: auto;" /></a>
-  <a href="https://www.producthunt.com/posts/1panel?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-1panel" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=639696&theme=light" alt="1Panel - Top&#0045;Rated&#0032;web&#0045;based&#0032;Linux&#0032;server&#0032;management&#0032;tool | Product Hunt" style="width: 180px; height: auto;" /></a>
+  تم التحقق من أكثر من <strong>2.5</strong> مليون عملية تثبيت لـ 1Panel حول العالم.
 </p>
+
+<p align="center">
+  <a href="https://trendshift.io/repositories/2462" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2462" alt="1Panel-dev%2F1Panel | Trendshift" style="width: 240px; height: auto;" /></a>
+</p>
+
 <p align="center">
   <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="License: GPL v3"></a>
-  <a href="https://app.codacy.com/gh/1Panel-dev/1Panel?utm_source=github.com&utm_medium=referral&utm_content=1Panel-dev/1Panel&utm_campaign=Badge_Grade_Dashboard"><img src="https://app.codacy.com/project/badge/Grade/da67574fd82b473992781d1386b937ef" alt="Codacy"></a>
-  <a href="https://discord.gg/bUpUqWqdRr" target="_blank">
-        <img src="https://img.shields.io/discord/1318846410149335080?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb"
-            alt="chat on Discord"></a>  
+  <a href="https://discord.gg/bUpUqWqdRr"><img src="https://img.shields.io/discord/1318846410149335080?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb" alt="Discord"></a>
   <a href="https://github.com/1Panel-dev/1Panel/releases"><img src="https://img.shields.io/github/v/release/1Panel-dev/1Panel" alt="GitHub release"></a>
-  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="Stars"></a><br>
+  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="Stars"></a>
 </p>
+
 <p align="center">
   <a href="/README.md"><img alt="English" src="https://img.shields.io/badge/English-d9d9d9"></a>
   <a href="/docs/README.zh-Hans.md"><img alt="中文(简体)" src="https://img.shields.io/badge/中文(简体)-d9d9d9"></a>
   <a href="/docs/README.ja.md"><img alt="日本語" src="https://img.shields.io/badge/日本語-d9d9d9"></a>
   <a href="/docs/README.pt-br.md"><img alt="Português (Brasil)" src="https://img.shields.io/badge/Português (Brasil)-d9d9d9"></a>
-  <a href="/docs/README.ar.md"><img alt="العربية" src="https://wsrv.nl/?url=https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-d9d9d9&amp;w=52&amp;h=20&amp;fit=cover&amp;dpr=2&amp;output=png" width="52" height="20"></a><br>
+  <a href="/docs/README.ar.md"><img alt="العربية" src="https://wsrv.nl/?url=https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-d9d9d9&amp;w=52&amp;h=20&amp;fit=cover&amp;dpr=2&amp;output=png" width="52" height="20"></a>
   <a href="/docs/README.de.md"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-d9d9d9"></a>
   <a href="/docs/README.es-es.md"><img alt="Español" src="https://img.shields.io/badge/Español-d9d9d9"></a>
   <a href="/docs/README.fr.md"><img alt="français" src="https://img.shields.io/badge/français-d9d9d9"></a>
@@ -28,39 +29,41 @@
   <a href="/docs/README.id.md"><img alt="Bahasa Indonesia" src="https://img.shields.io/badge/Bahasa Indonesia-d9d9d9"></a>
   <a href="/docs/README.zh-Hant.md"><img alt="中文(繁體)" src="https://img.shields.io/badge/中文(繁體)-d9d9d9"></a>
   <a href="/docs/README.tr.md"><img alt="Türkçe" src="https://img.shields.io/badge/Türkçe-d9d9d9"></a>
-  <a href="/docs/README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-d9d9d9"></a>
+  <a href="/docs/README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/Русский-d9d9d9"></a>
   <a href="/docs/README.ms.md"><img alt="Bahasa Melayu" src="https://img.shields.io/badge/Bahasa Melayu-d9d9d9"></a>
   <a href="/docs/README.fa.md"><img alt="Persian" src="https://wsrv.nl/?url=https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-d9d9d9&amp;w=52&amp;h=20&amp;fit=cover&amp;dpr=2&amp;output=png" width="52" height="20"></a>
   <a href="/docs/README.lo.md"><img alt="ພາສາລາວ" src="https://wsrv.nl/?url=https://img.shields.io/badge/%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2%E0%BA%A5%E0%BA%B2%E0%BA%A7-d9d9d9&amp;w=66&amp;h=20&amp;fit=cover&amp;dpr=2&amp;output=png" width="66" height="20"></a>
 </p>
 
-------------------------------
+---
 
 ## ما هو 1Panel؟
 
-يحظى 1Panel بدعم مجتمع عالمي يضم أكثر من 2.5 مليون مستخدم يستضيفون خدماتهم بأنفسهم. وهو لوحة حديثة ومفتوحة المصدر لإدارة خوادم Linux ومنصة خفيفة لإدارة الذكاء الاصطناعي.
+1Panel لوحة حديثة ومفتوحة المصدر لإدارة خوادم Linux ومنصة خفيفة لإدارة الذكاء الاصطناعي.
 
-- **إدارة الذكاء الاصطناعي**: منصة موحدة تمتد من الأجهزة إلى وكلاء الذكاء الاصطناعي، وتضم AI Gateway وSkills Hub مع إدارة مركزية للوكلاء والنماذج.
+- **إدارة الذكاء الاصطناعي (Metal-to-Agent)**: منصة موحدة تمتد من الأجهزة إلى وكلاء الذكاء الاصطناعي، وتضم AI Gateway وSkills Hub مع إدارة مركزية للوكلاء والنماذج.
 - **إدارة مرئية فعالة**: إدارة المراقبة والملفات وقواعد البيانات والحاويات على خوادم Linux من خلال واجهة الويب.
-- **نشر سريع للمواقع**: التكامل مع WordPress وHalo وتسهيل إعداد النطاقات وشهادات SSL.
-- **متجر تطبيقات منتقاة**: يضم 211+ تطبيقًا مفتوح المصدر يمكن تثبيتها وتحديثها بنقرة واحدة.
+- **نشر سريع للمواقع**: يتكامل 1Panel مع WordPress وHalo لربط النطاقات وإعداد شهادات SSL بنقرة واحدة.
+- **متجر تطبيقات منتقاة**: يضم تطبيقات مفتوح المصدر يمكن تثبيتها وتحديثها بنقرة واحدة.
 - **أمان بمستوى المؤسسات**: يقلل النشر المعتمد على الحاويات مساحة التعرض للثغرات، ويساعد WAF وسجلات التدقيق على حماية الخادم.
 - **نسخ احتياطي بنقرة واحدة**: نسخ البيانات واستعادتها وربطها بخدمات تخزين سحابي متعددة.
 
 ## لماذا 1Panel؟
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| الميزات الموثّقة | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
 | مجاني ومفتوح المصدر | ✅ | ❌ | جزئيًا | ✅ |
-| إدارة الذكاء الاصطناعي | ✅ | ❌ | ❌ | ❌ |
-| متجر تطبيقات بنقرة واحدة | ✅ 211+ تطبيقًا | ❌ | ✅ | ❌ |
-| واجهة حديثة (بعد 2020) | ✅ | ❌ | جزئيًا | ❌ |
-| إدارة Docker / الحاويات | ✅ | ❌ | ❌ | ❌ |
-| تطوير نشط | ✅ | ✅ | ✅ | بطيء |
+| إدارة الذكاء الاصطناعي | ✅ | مساعد ذكي | مساعد ذكي | ❌ |
+| متجر التطبيقات بنقرة واحدة | ✅ 211+ تطبيق | جزئيًا | ✅ | ❌ |
+| إدارة Docker / الحاويات | ✅ | إضافة Plesk | ✅ | وحدة خارجية |
+| Docker Compose | ✅ | إضافة Plesk | ✅ | ❌ |
+| لقطات اللوحة واستعادتها | ✅ | ❌ | ❌ | ❌ |
+| إدارة الأجهزة الافتراضية | ✅ | ❌ | ❌ | Cloudmin |
+| مراقبة GPU | ✅ | ❌ | ❌ | ❌ |
 
 ## البدء السريع
 
-جهّز خادم Linux ثم شغّل البرنامج النصي التالي:
+لتثبيت 1Panel، نفّذ الأمر التالي بصلاحيات المستخدم `root` على خادم Linux.
 
 ```bash
 bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
@@ -72,7 +75,24 @@ bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
 
 ![واجهة 1Panel](https://resource.1panel.pro/img/overview_en_v2.png)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=1Panel-dev/1Panel&type=Date)](https://star-history.com/#1Panel-dev/1Panel&Date)
+## مقارنة الإصدارات
+
+يبقى 1Panel OSS مجانيًا دائمًا. يضيف إصدارا Pro وEnterprise ميزات للفرق وبيئات الإنتاج.
+
+| الميزة | OSS | Pro | Enterprise |
+|---|:---:|:---:|:---:|
+| تثبيت التطبيقات بنقرة واحدة | ✅ | ✅ | ✅ |
+| وكلاء OpenClaw | 5 | بلا حدود | بلا حدود |
+| إدارة الأجهزة الافتراضية | ✅ | ✅ | ✅ |
+| [AI Gateway](https://1panel.pro/docs/v2/user_manual/ai/gateway/) | ❌ | ❌ | ✅ |
+| WAF | أساسي | متقدم | متقدم |
+| حماية المواقع من العبث | ❌ | ✅ | ✅ |
+| تقارير مراقبة المواقع | ❌ | ✅ | ✅ |
+| إدارة عقد متعددة | ❌ | ✅ | ✅ |
+| شعار وألوان مخصصة | ❌ | ✅ | ✅ |
+| دعم ذو أولوية | ❌ | ✅ | ✅ |
+
+[1Panel Pro](https://1panel.pro/pro-edition) · [1Panel Enterprise](https://1panel.pro/enterprise-edition)
 
 ## المجتمع والدعم
 
@@ -87,5 +107,6 @@ bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
 ## الترخيص
 
 مرخّص بموجب [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html).
+
 
 </div>

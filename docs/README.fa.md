@@ -1,9 +1,8 @@
+<div dir="rtl">
+
 <p align="center"><a href="https://1panel.pro"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
-
-<h3 align="center">پنل کنترل سرور مجازی متن‌باز با پشتیبانی بومی از عامل‌های هوش مصنوعی</h3>
-
 <p align="center">
-  محبوبِ جامعه‌ای جهانی با بیش از <strong>۲٫۵ میلیون</strong> کاربر خودمیزبان
+  بیش از <strong>۲٫۵ میلیون</strong> نصب تأییدشده در سراسر جهان
 </p>
 
 <p align="center">
@@ -11,11 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="مجوز: GPL v3"></a>
-  <a href="https://app.codacy.com/gh/1Panel-dev/1Panel"><img src="https://app.codacy.com/project/badge/Grade/da67574fd82b473992781d1386b937ef" alt="Codacy"></a>
+  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="License: GPL v3"></a>
   <a href="https://discord.gg/bUpUqWqdRr"><img src="https://img.shields.io/discord/1318846410149335080?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb" alt="Discord"></a>
-  <a href="https://github.com/1Panel-dev/1Panel/releases"><img src="https://img.shields.io/github/v/release/1Panel-dev/1Panel" alt="انتشار گیت‌هاب"></a>
-  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="ستاره‌ها"></a>
+  <a href="https://github.com/1Panel-dev/1Panel/releases"><img src="https://img.shields.io/github/v/release/1Panel-dev/1Panel" alt="GitHub release"></a>
+  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -45,27 +43,29 @@
 
 👉 ویدیوی [معرفی ۲ دقیقه‌ای](https://www.youtube.com/watch?v=Jl_wqp-XA08) را تماشا کنید
 
-- **مدیریت هوش مصنوعی**: پلتفرمی یکپارچه از سخت‌افزار تا عامل‌های هوش مصنوعی، با AI Gateway و Skills Hub و مدیریت متمرکز عامل‌ها و مدل‌ها.
+- **مدیریت هوش مصنوعی (Metal-to-Agent)**: پلتفرمی یکپارچه از سخت‌افزار تا عامل‌های هوش مصنوعی، با AI Gateway و Skills Hub و مدیریت متمرکز عامل‌ها و مدل‌ها.
 - **مدیریت بصری کارآمد**: پایش، فایل‌ها، پایگاه‌های داده و کانتینرهای سرور لینوکس را از رابط وب مدیریت کنید.
-- **راه‌اندازی سریع وب‌سایت**: با WordPress و Halo یکپارچه می‌شود و پیکربندی دامنه و گواهی SSL را ساده می‌کند.
-- **فروشگاه برنامه‌های منتخب**: 211+ برنامه متن‌باز را می‌توان با یک کلیک نصب و به‌روزرسانی کرد.
+- **راه‌اندازی سریع وب‌سایت**: یکپارچگی با WordPress و Halo امکان اتصال دامنه و تنظیم گواهی SSL را با یک کلیک فراهم می‌کند.
+- **فروشگاه برنامه‌های منتخب**: برنامه‌های متن‌باز را می‌توان با یک کلیک نصب و به‌روزرسانی کرد.
 - **امنیت سازمانی**: استقرار مبتنی بر کانتینر سطح در معرض آسیب‌پذیری را کاهش می‌دهد؛ WAF و گزارش‌های ممیزی به محافظت از سرور کمک می‌کنند.
 - **پشتیبان‌گیری با یک کلیک**: از داده‌ها نسخه پشتیبان بگیرید، آن‌ها را بازیابی کنید و به سرویس‌های ذخیره‌سازی ابری متصل شوید.
 
 ## چرا 1Panel؟
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| قابلیت‌های مستندشده | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
 | رایگان و متن‌باز | ✅ | ❌ | جزئی | ✅ |
-| مدیریت هوش مصنوعی | ✅ | ❌ | ❌ | ❌ |
-| فروشگاه برنامه با نصب یک‌کلیکی | ✅ 211+ برنامه | ❌ | ✅ | ❌ |
-| رابط مدرن (پس از ۲۰۲۰) | ✅ | ❌ | جزئی | ❌ |
-| مدیریت Docker / کانتینر | ✅ | ❌ | ❌ | ❌ |
-| توسعه فعال | ✅ | ✅ | ✅ | کند |
+| مدیریت هوش مصنوعی | ✅ | دستیار هوش مصنوعی | دستیار هوش مصنوعی | ❌ |
+| فروشگاه برنامه با نصب یک‌کلیکی | ✅ ۲۱۱+ برنامه | جزئی | ✅ | ❌ |
+| مدیریت Docker / کانتینر | ✅ | افزونه Plesk | ✅ | ماژول شخص ثالث |
+| Docker Compose | ✅ | افزونه Plesk | ✅ | ❌ |
+| اسنپ‌شات و بازیابی پنل | ✅ | ❌ | ❌ | ❌ |
+| مدیریت ماشین مجازی | ✅ | ❌ | ❌ | Cloudmin |
+| پایش GPU | ✅ | ❌ | ❌ | ❌ |
 
 ## شروع سریع
 
-یک سرور لینوکس آماده کنید و این اسکریپت را اجرا کنید:
+برای نصب 1Panel، دستور زیر را با دسترسی `root` روی سرور لینوکس خود اجرا کنید.
 
 ```bash
 bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
@@ -77,26 +77,24 @@ bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
 
 ![رابط 1Panel](https://resource.1panel.pro/img/overview_en_v2.png)
 
-## نسخه حرفه‌ای
+## مقایسه نسخه‌ها
 
-1Panel OSS برای همیشه رایگان است. نسخه Pro ویژگی‌هایی را اضافه می‌کند که برای تیم‌ها و بارهای تولیدی طراحی شده‌اند:
+نسخه 1Panel OSS همیشه رایگان است. نسخه‌های Pro و Enterprise امکانات بیشتری برای تیم‌ها و محیط‌های عملیاتی ارائه می‌دهند.
 
-| ویژگی | OSS | Pro |
-|---------|:---:|:---:|
-| نصب یک‌کلیکی برنامه | ✅ | ✅ |
-| عامل‌های هوش مصنوعی (OpenClaw) | 5 عامل | نامحدود |
-| WAF و امنیت پیشرفته | پایه | ✅ |
-| محافظت در برابر دستکاری وب‌سایت | ❌ | ✅ |
-| گزارش‌های پایش وب‌سایت | ❌ | ✅ |
-| مدیریت چند گره | ❌ | ✅ |
-| لوگو و تم سفارشی | ❌ | ✅ |
-| پشتیبانی اولویت‌دار | ❌ | ✅ |
+| ویژگی | OSS | Pro | Enterprise |
+|---|:---:|:---:|:---:|
+| نصب برنامه با یک کلیک | ✅ | ✅ | ✅ |
+| عامل‌های OpenClaw | 5 | نامحدود | نامحدود |
+| مدیریت ماشین مجازی | ✅ | ✅ | ✅ |
+| [AI Gateway](https://1panel.pro/docs/v2/user_manual/ai/gateway/) | ❌ | ❌ | ✅ |
+| WAF | پایه | پیشرفته | پیشرفته |
+| محافظت در برابر دستکاری سایت | ❌ | ✅ | ✅ |
+| گزارش‌های پایش سایت | ❌ | ✅ | ✅ |
+| مدیریت چند گره | ❌ | ✅ | ✅ |
+| لوگو و رنگ‌های سفارشی پوسته | ❌ | ✅ | ✅ |
+| پشتیبانی اولویت‌دار | ❌ | ✅ | ✅ |
 
-**از ۸۰ دلار در سال.** [مقایسه طرح‌ها و شروع دوره آزمایشی ۳۰ روزه رایگان →](https://1panel.pro/pro-edition)
-
-## تاریخچه ستاره
-
-[![نمودار تاریخچه ستاره](https://api.star-history.com/svg?repos=1Panel-dev/1Panel&type=Date)](https://star-history.com/#1Panel-dev/1Panel&Date)
+[1Panel Pro](https://1panel.pro/pro-edition) · [1Panel Enterprise](https://1panel.pro/enterprise-edition)
 
 ## انجمن و پشتیبانی
 
@@ -111,3 +109,6 @@ bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
 ## مجوز
 
 تحت مجوز [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) منتشر شده است.
+
+
+</div>

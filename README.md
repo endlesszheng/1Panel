@@ -1,6 +1,6 @@
 <p align="center"><a href="https://1panel.pro"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
 <p align="center">
-  Loved by a global community of <strong>2.5M+</strong> self-hosters.
+  <strong>2.5M+</strong> verified installations worldwide.
 </p>
 
 <p align="center">
@@ -38,27 +38,29 @@
 ## What is 1Panel?
 
 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. Through an intuitive web interface, it provides users with comprehensive, one-stop server management capabilities:
-- **AI Management**: Offers a unified management platform from bare metal to agents (Metal-to-Agent). It integrates an AI gateway, and Skills Hub, while supporting centralized management of agents and models.
+- **AI Management**: Offers a unified management platform from bare metal to agents (Metal-to-Agent). It integrates AI Gateway and Skills Hub while supporting centralized management of agents and models.
 - **Efficient Visual Operations**: Easily manage Linux servers through a web-based GUI, streamlining tasks such as host monitoring, file management, database management, and container management.
 - **Rapid Website Deployment**: Deeply integrates with popular website builders like WordPress and Halo. It enables one-click domain binding and SSL certificate configuration, significantly lowering the barrier to website creation.
 - **Curated App Store**: Features a built-in store of high-quality open-source applications, providing one-click installation and upgrade services to effortlessly extend server capabilities.
 - **Enterprise-Grade Security**: Deploys applications based on container technology to effectively minimize vulnerability exposure. It also provides security features such as WAF and log auditing to ensure comprehensive server protection.
-- **One-Click Data Backup**: Supports one-click backup and restoration, and integrates with various cloud storage solutions to ensure data security and prevent loss.
+- **One-Click Data Backup**: Supports one-click backup and restoration and integrates with various cloud storage solutions to ensure data security and prevent loss.
 
 ## Why 1Panel?
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| Documented features | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
 | Free & open source | ✅ | ❌ | Partial | ✅ |
-| AI management | ✅ | ❌ | ❌ | ❌ |
-| One-click app marketplace | ✅ 211+ apps | ❌ | ✅ | ❌ |
-| Modern UI (post-2020) | ✅ | ❌ | Partial | ❌ |
-| Docker / container management | ✅ | ❌ | ❌ | ❌ |
-| Active development | ✅ | ✅ | ✅ | Slow |
+| AI management | ✅ | AI assistant | AI assistant | ❌ |
+| One-click app marketplace | ✅ 211+ apps | Partial | ✅ | ❌ |
+| Docker / container management | ✅ | Plesk extension | ✅ | Third-party module |
+| Docker Compose | ✅ | Plesk extension | ✅ | ❌ |
+| Panel snapshots & recovery | ✅ | ❌ | ❌ | ❌ |
+| VM management | ✅ | ❌ | ❌ | Cloudmin |
+| GPU monitoring | ✅ | ❌ | ❌ | ❌ |
 
 ## Quick Start
 
-Prepare your Linux server and run the following script:
+Run the following command as `root` on your Linux server to install 1Panel.
 
 ```bash
 bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
@@ -71,22 +73,24 @@ Run `1pctl user-info` via SSH if you need to retrieve your access credentials.
 
 ![1Panel UI](https://resource.1panel.pro/img/overview_en_v2.png)
 
-## Pro Edition
+## Edition Comparison
 
-1Panel OSS is free forever. 1Panel Pro and Ent adds features built for teams and production workloads:
+1Panel OSS is free forever. 1Panel Pro and Enterprise add features built for teams and production workloads.
 
-| Feature | OSS | Pro | Ent |
-|---------|:---:|:---:|:---:|
+| Feature | OSS | Pro | Enterprise |
+|---|:---:|:---:|:---:|
 | One-click app installs | ✅ | ✅ | ✅ |
-| AI agents (OpenClaw) | 5 agent | Unlimited | ✅ |
-| WAF & advanced security | Basic | ✅ | ✅ |
+| OpenClaw agents | 5 | Unlimited | Unlimited |
+| VM management | ✅ | ✅ | ✅ |
+| [AI Gateway](https://1panel.pro/docs/v2/user_manual/ai/gateway/) | ❌ | ❌ | ✅ |
+| WAF | Basic | Advanced | Advanced |
 | Website tamper protection | ❌ | ✅ | ✅ |
-| Website uptime monitoring | ❌ | ✅ | ✅ |
+| Website monitoring reports | ❌ | ✅ | ✅ |
 | Multi-node management | ❌ | ✅ | ✅ |
-| Custom logo & theme | ❌ | ✅ | ✅ |
-| KVM Web UI | ❌ | ❌ | ✅ |
-| AI Gateway | ❌ | ❌ | ✅ |
-| Priority support | ❌ | ❌ | ✅ |
+| Custom logo & theme colors | ❌ | ✅ | ✅ |
+| Priority support | ❌ | ✅ | ✅ |
+
+[1Panel Pro](https://1panel.pro/pro-edition) · [1Panel Enterprise](https://1panel.pro/enterprise-edition)
 
 ## Community & Support
 

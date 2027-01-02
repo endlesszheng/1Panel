@@ -1,9 +1,6 @@
 <p align="center"><a href="https://1panel.pro"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
-
-<h3 align="center">ແຜງຄວບຄຸມ VPS ແບບໂອເພນຊອດ ພ້ອມການຮອງຮັບເອເຈນ AI ໃນຕົວ</h3>
-
 <p align="center">
-  ເປັນທີ່ນິຍົມໃນກຸ່ມຜູ້ໃຊ້ self-hosting ທົ່ວໂລກຫຼາຍກວ່າ <strong>2.5M+</strong> ຄົນ
+  ມີການຢືນຢັນການຕິດຕັ້ງ 1Panel ຫຼາຍກວ່າ <strong>2.5 ລ້ານ</strong> ຄັ້ງທົ່ວໂລກ
 </p>
 
 <p align="center">
@@ -11,11 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="ໃບອະນຸຍາດ: GPL v3"></a>
-  <a href="https://app.codacy.com/gh/1Panel-dev/1Panel"><img src="https://app.codacy.com/project/badge/Grade/da67574fd82b473992781d1386b937ef" alt="Codacy"></a>
+  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="License: GPL v3"></a>
   <a href="https://discord.gg/bUpUqWqdRr"><img src="https://img.shields.io/discord/1318846410149335080?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb" alt="Discord"></a>
-  <a href="https://github.com/1Panel-dev/1Panel/releases"><img src="https://img.shields.io/github/v/release/1Panel-dev/1Panel" alt="ລຸ້ນທີ່ເຜີຍແຜ່ໃນ GitHub"></a>
-  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="ດາວ"></a>
+  <a href="https://github.com/1Panel-dev/1Panel/releases"><img src="https://img.shields.io/github/v/release/1Panel-dev/1Panel" alt="GitHub release"></a>
+  <a href="https://github.com/1Panel-dev/1Panel"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -45,27 +41,29 @@
 
 👉 ເບິ່ງ [ວິດີໂອແນະນຳ 2 ນາທີ](https://www.youtube.com/watch?v=Jl_wqp-XA08)
 
-- **ການຈັດການ AI**: ແພລດຟອມລວມຈາກຮາດແວໄປຫາ AI agent, ມີ AI Gateway ແລະ Skills Hub ພ້ອມການຈັດການ agent ແລະ model ແບບສູນກາງ.
+- **ການຈັດການ AI (Metal-to-Agent)**: ແພລດຟອມລວມຈາກຮາດແວໄປຫາ AI agent, ມີ AI Gateway ແລະ Skills Hub ພ້ອມການຈັດການ agent ແລະ model ແບບສູນກາງ.
 - **ການຈັດການຜ່ານພາບທີ່ມີປະສິດທິພາບ**: ຈັດການການຕິດຕາມ, ໄຟລ໌, ຖານຂໍ້ມູນ ແລະ container ຂອງ Linux ຜ່ານ Web GUI.
-- **ນຳໃຊ້ເວັບໄຊຢ່າງໄວ**: ຮອງຮັບ WordPress ແລະ Halo ແລະ ຊ່ວຍຕັ້ງຄ່າ domain ກັບໃບຮັບຮອງ SSL.
-- **ຮ້ານແອັບຄັດສັນ**: ມີແອັບໂອເພນຊອດ 211+ ລາຍການ ທີ່ຕິດຕັ້ງ ແລະ ອັບເດດໄດ້ດ້ວຍຄລິກດຽວ.
+- **ນຳໃຊ້ເວັບໄຊຢ່າງໄວ**: ການເຊື່ອມຕໍ່ກັບ WordPress ແລະ Halo ຊ່ວຍໃຫ້ຜູກໂດເມນ ແລະ ຕັ້ງຄ່າໃບຮັບຮອງ SSL ໄດ້ໃນຄລິກດຽວ.
+- **ຮ້ານແອັບຄັດສັນ**: ມີແອັບໂອເພນຊອດ ທີ່ຕິດຕັ້ງ ແລະ ອັບເດດໄດ້ດ້ວຍຄລິກດຽວ.
 - **ຄວາມປອດໄພລະດັບອົງກອນ**: ການນຳໃຊ້ຜ່ານ container ຊ່ວຍຫຼຸດພື້ນທີ່ສ່ຽງ; WAF ແລະ ບັນທຶກ audit ຊ່ວຍປົກປ້ອງເຊີບເວີ.
 - **ສຳຮອງຂໍ້ມູນດ້ວຍຄລິກດຽວ**: ສຳຮອງ ແລະ ກູ້ຄືນຂໍ້ມູນ ພ້ອມເຊື່ອມຕໍ່ບ່ອນເກັບຂໍ້ມູນ cloud ຫຼາຍປະເພດ.
 
 ## ເປັນຫຍັງຈຶ່ງເລືອກ 1Panel?
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| ຄຸນສົມບັດທີ່ລະບຸໃນເອກະສານ | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
-| ຟຣີ ແລະ ໂອເພນຊອດ | ✅ | ❌ | ບາງສ່ວນ | ✅ |
-| ການຈັດການ AI | ✅ | ❌ | ❌ | ❌ |
-| ຮ້ານແອັບຄລິກດຽວ | ✅ 211+ ແອັບ | ❌ | ✅ | ❌ |
-| UI ທັນສະໄໝ (ຫຼັງປີ 2020) | ✅ | ❌ | ບາງສ່ວນ | ❌ |
-| ຈັດການ Docker / container | ✅ | ❌ | ❌ | ❌ |
-| ພັດທະນາຢ່າງຕໍ່ເນື່ອງ | ✅ | ✅ | ✅ | ຊ້າ |
+| ຟຣີ ແລະ open source | ✅ | ❌ | ບາງສ່ວນ | ✅ |
+| ຈັດການ AI | ✅ | ຜູ້ຊ່ວຍ AI | ຜູ້ຊ່ວຍ AI | ❌ |
+| ຮ້ານແອັບຄລິກດຽວ | ✅ 211+ ແອັບ | ບາງສ່ວນ | ✅ | ❌ |
+| ຈັດການ Docker / container | ✅ | ສ່ວນຂະຫຍາຍ Plesk | ✅ | ໂມດູນພາຍນອກ |
+| Docker Compose | ✅ | ສ່ວນຂະຫຍາຍ Plesk | ✅ | ❌ |
+| ສະແນັບຊັອດ ແລະ ການກູ້ຄືນແຜງຄວບຄຸມ | ✅ | ❌ | ❌ | ❌ |
+| ການຈັດການເຄື່ອງສະເໝືອນ | ✅ | ❌ | ❌ | Cloudmin |
+| ການຕິດຕາມ GPU | ✅ | ❌ | ❌ | ❌ |
 
 ## ເລີ່ມຕົ້ນຢ່າງໄວ
 
-ກຽມເຊີບເວີ Linux ແລ້ວຮັນສະຄຣິບນີ້:
+ເພື່ອຕິດຕັ້ງ 1Panel ໃຫ້ຮັນຄຳສັ່ງຕໍ່ໄປນີ້ໃນຖານະ `root` ເທິງເຊີບເວີ Linux ຂອງທ່ານ.
 
 ```bash
 bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
@@ -77,26 +75,24 @@ bash -c "$(curl -sSL https://resource.1panel.pro/v2/quick_start.sh)"
 
 ![ໜ້າຈໍ 1Panel](https://resource.1panel.pro/img/overview_en_v2.png)
 
-## ຮຸ່ນ Pro
+## ປຽບທຽບຮຸ່ນ
 
-1Panel OSS ໃຊ້ງານໄດ້ຟຣີຕະຫຼອດໄປ. ຮຸ່ນ Pro ເພີ່ມຄຸນສົມບັດທີ່ອອກແບບສຳລັບທີມ ແລະ ວຽກລະດັບການຜະລິດ:
+1Panel OSS ໃຊ້ໄດ້ຟຣີຕະຫຼອດໄປ. ຮຸ່ນ Pro ແລະ Enterprise ເພີ່ມຄຸນສົມບັດສຳລັບທີມ ແລະ ລະບົບທີ່ໃຊ້ງານຈິງ.
 
-| ຄຸນສົມບັດ | OSS | Pro |
-|---------|:---:|:---:|
-| ຕິດຕັ້ງແອັບດ້ວຍຄລິກດຽວ | ✅ | ✅ |
-| ເອເຈນ AI (OpenClaw) | 5 ເອເຈນ | ບໍ່ຈຳກັດ |
-| WAF ແລະ ຄວາມປອດໄພຂັ້ນສູງ | ພື້ນຖານ | ✅ |
-| ປ້ອງກັນການດັດແປງເວັບໄຊ | ❌ | ✅ |
-| ລາຍງານການຕິດຕາມເວັບໄຊ | ❌ | ✅ |
-| ການຈັດການຫຼາຍໂນດ | ❌ | ✅ |
-| ໂລໂກ້ ແລະ ຮູບແບບການສະແດງຜົນກຳນົດເອງ | ❌ | ✅ |
-| ການຊ່ວຍເຫຼືອລຳດັບຕົ້ນ | ❌ | ✅ |
+| ຄຸນສົມບັດ | OSS | Pro | Enterprise |
+|---|:---:|:---:|:---:|
+| ຕິດຕັ້ງແອັບດ້ວຍຄລິກດຽວ | ✅ | ✅ | ✅ |
+| ເອເຈນ OpenClaw | 5 | ບໍ່ຈຳກັດ | ບໍ່ຈຳກັດ |
+| ການຈັດການເຄື່ອງສະເໝືອນ | ✅ | ✅ | ✅ |
+| [AI Gateway](https://1panel.pro/docs/v2/user_manual/ai/gateway/) | ❌ | ❌ | ✅ |
+| WAF | ພື້ນຖານ | ຂັ້ນສູງ | ຂັ້ນສູງ |
+| ປ້ອງກັນການດັດແປງເວັບໄຊ | ❌ | ✅ | ✅ |
+| ລາຍງານການຕິດຕາມເວັບໄຊ | ❌ | ✅ | ✅ |
+| ຈັດການຫຼາຍໂນດ | ❌ | ✅ | ✅ |
+| ປັບແຕ່ງໂລໂກ້ ແລະ ສີຂອງຮູບແບບ | ❌ | ✅ | ✅ |
+| ບໍລິການຊ່ວຍເຫຼືອກ່ອນ | ❌ | ✅ | ✅ |
 
-**ເລີ່ມຕົ້ນທີ່ $80/ປີ.** [ປຽບທຽບແຜນ ແລະ ເລີ່ມທົດລອງຟຣີ 30 ມື້ →](https://1panel.pro/pro-edition)
-
-## ປະຫວັດດາວ
-
-[![ກຣາຟປະຫວັດດາວ](https://api.star-history.com/svg?repos=1Panel-dev/1Panel&type=Date)](https://star-history.com/#1Panel-dev/1Panel&Date)
+[1Panel Pro](https://1panel.pro/pro-edition) · [1Panel Enterprise](https://1panel.pro/enterprise-edition)
 
 ## ຊຸມຊົນ ແລະ ການຊ່ວຍເຫຼືອ
 

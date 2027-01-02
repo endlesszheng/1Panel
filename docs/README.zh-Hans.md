@@ -1,6 +1,6 @@
 <p align="center"><a href="https://1panel.cn"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
 <p align="center"><b>现代化、开源的 Linux 服务器运维管理面板与轻量级 AI 管理平台</b></p>
-<p align="center">受到全球 <strong>2.5M+</strong> 自托管用户的喜爱。</p>
+<p align="center">全球已有超过 <strong>250 万</strong> 次 1Panel 安装经过验证。</p>
 <p align="center">
   <a href="https://trendshift.io/repositories/2462" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2462" alt="1Panel-dev%2F1Panel | Trendshift" style="width: 180px; height: auto;" /></a>
   <a href="https://hellogithub.com/repository/71791baf930149ac9b84e1acf186573f" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=71791baf930149ac9b84e1acf186573f&claim_uid=p8vB3kP5CMrthiL&theme=dark&theme=neutral" alt="Featured｜HelloGitHub" style="width: 180px; height: auto;" /></a>
@@ -47,20 +47,22 @@
 
 ## 为什么选择 1Panel？
 
-| | 1Panel | cPanel / Plesk | aaPanel | Webmin |
+| 官方文档所列功能 | 1Panel | cPanel / Plesk | aaPanel | Webmin |
 |--|--------|----------------|---------|--------|
 | 免费且开源 | ✅ | ❌ | 部分支持 | ✅ |
-| AI 管理 | ✅ | ❌ | ❌ | ❌ |
-| 一键应用商店 | ✅ 211+ 个应用 | ❌ | ✅ | ❌ |
-| 现代化界面（2020 年后） | ✅ | ❌ | 部分支持 | ❌ |
-| Docker / 容器管理 | ✅ | ❌ | ❌ | ❌ |
-| 持续活跃开发 | ✅ | ✅ | ✅ | 较慢 |
+| AI 管理 | ✅ | AI 助手 | AI 助手 | ❌ |
+| 一键应用商店 | ✅ 211+ 应用 | 部分支持 | ✅ | ❌ |
+| Docker / 容器管理 | ✅ | Plesk 扩展 | ✅ | 第三方模块 |
+| Docker Compose 编排 | ✅ | Plesk 扩展 | ✅ | ❌ |
+| 面板快照与恢复 | ✅ | ❌ | ❌ | ❌ |
+| 虚拟机管理 | ✅ | ❌ | ❌ | Cloudmin |
+| GPU 监控 | ✅ | ❌ | ❌ | ❌ |
 
 ## 快速开始
 
 **一键安装**
 
-执行如下命令一键安装 1Panel:
+请以 `root` 用户身份执行以下命令，一键安装 1Panel。
 
 ```bash
 bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_start.sh)"
@@ -74,18 +76,35 @@ bash -c "$(curl -sSL https://resource.fit2cloud.com/1panel/package/v2/quick_star
 
 ![1Panel 界面](https://resource.1panel.pro/img/overview_en_v2.png)
 
+## 版本对比
+
+1Panel 社区版永久免费。专业版和企业版为团队协作和生产环境提供更多功能。
+
+| 功能 | 社区版 | 专业版 | 企业版 |
+|---|:---:|:---:|:---:|
+| 一键安装应用 | ✅ | ✅ | ✅ |
+| OpenClaw 智能体 | 5 | 不限 | 不限 |
+| 虚拟机管理 | ✅ | ✅ | ✅ |
+| AI 网关用户 | 10 | 10 | 不限 |
+| 高级 WAF | ❌ | ✅ | ✅ |
+| 网站防篡改 | ❌ | ✅ | ✅ |
+| 网站监控报表 | ❌ | ✅ | ✅ |
+| 多节点管理 | ❌ | ✅ | ✅ |
+| 自定义 Logo | ❌ | ✅ | ✅ |
+| 企业级支持 | ❌ | ❌ | ✅ |
+
+[官方版本对比](https://1panel.cn/versions.html) · [专业版详情](https://www.lxware.cn/1panel)
+
 ## 社区与支持
 
 - **文档** — [1Panel 使用手册](https://docs.fit2cloud.com/1panel/)
 - **社区论坛** — [论坛求助](https://bbs.fit2cloud.com/c/1p/7)
+- **微信交流群** — [查看加入方式](https://bbs.fit2cloud.com/t/topic/2147)
 - **问题反馈** — [GitHub Issues](https://github.com/1Panel-dev/1Panel/issues)
 
 ## 安全
 
 发现安全漏洞？请在披露前阅读 [SECURITY.md](/SECURITY.md)。
-## 版本对比
-
-https://1panel.cn/versions.html
 
 ## 飞致云的其他明星项目
 
